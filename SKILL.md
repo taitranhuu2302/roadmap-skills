@@ -80,8 +80,9 @@ Any other agent, or a shell where the variable is unset, uses the install path d
 install first, then project install:
 
 ```bash
-bash ~/.agents/skills/roadmap/scripts/roadmap.sh sync      # npx skills add -g
-bash ./.claude/skills/roadmap/scripts/roadmap.sh sync      # project install (Claude Code)
+bash ~/.agents/skills/roadmap/scripts/roadmap.sh sync   # global, symlink install
+bash ~/.claude/skills/roadmap/scripts/roadmap.sh sync   # global, copy install
+bash ./.claude/skills/roadmap/scripts/roadmap.sh sync   # project install
 ```
 
 The commands are `preflight`, `init`, `sync` (the default) and `features`. `features` prints
