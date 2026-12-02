@@ -35,9 +35,10 @@ Requires Node 22.20+ for the CLI (the skill itself is bash and awk).
 npx skills add taitranhuu2302/roadmap-skills -g -a claude-code
 ```
 
-`-g` installs to `~/.agents/skills/roadmap`, linked into `~/.claude/skills/roadmap`, so the skill
-is available in every project. Drop `-g` to install into the current repo instead
-(`./.agents/skills/roadmap`). Add `--list` to see what a repo offers before installing.
+`-g` installs to `~/.agents/skills/roadmap` and links it into `~/.claude/skills/roadmap`, so the
+skill is available in every project. Drop `-g` to install into the current repo instead
+(`./.claude/skills/roadmap`, with a `skills-lock.json` beside it). Add `--list` to see what a repo
+offers before installing.
 
 ### Dependencies
 
